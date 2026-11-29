@@ -1,7 +1,7 @@
 class Rune < Formula
   desc "Deck toolkit for AI harnesses: your runes, deployed"
   homepage "https://github.com/runedeck/cli"
-  version "0.7.1"
+  version "0.8.0"
   license "EUPL-1.2"
 
   head do
@@ -14,24 +14,24 @@ class Rune < Formula
   # x86-64 Linux. Every other platform builds the tagged source.
   on_macos do
     on_arm do
-      url "https://github.com/runedeck/cli/releases/download/v0.7.1/rune-cli-macos-aarch64.tar.gz"
-      sha256 "e080abc64e50f38ce5a2fbad11cab141b617de3946a52748f50eabaa8140bf7b"
+      url "https://github.com/runedeck/cli/releases/download/v0.8.0/rune-cli-macos-aarch64.tar.gz"
+      sha256 "b8b72630506bc6cbc85d5ce380c4653b682248c10c2832d9cd9edfacfbe509e5"
     end
     on_intel do
-      url "https://github.com/runedeck/cli/archive/refs/tags/v0.7.1.tar.gz"
-      sha256 "faed372929149669056119653320e54665aaa41e98116ba6f238a018d0103ff0"
+      url "https://github.com/runedeck/cli/archive/refs/tags/v0.8.0.tar.gz"
+      sha256 "f00f3e91561169b28aa53ddfea28d773edbe3da9e3085d7759ae2f21a71979ef"
       depends_on "rust" => :build
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/runedeck/cli/releases/download/v0.7.1/rune-cli-linux-x86_64.tar.gz"
-      sha256 "f38567a597151ea943e72caaeaaf7054607c83caff8587455a96963f86fa970d"
+      url "https://github.com/runedeck/cli/releases/download/v0.8.0/rune-cli-linux-x86_64.tar.gz"
+      sha256 "7a24272b2be9cd313a58bbe6cdf5020e05323d3f0ca33a33823b6850e884c44b"
     end
     on_arm do
-      url "https://github.com/runedeck/cli/archive/refs/tags/v0.7.1.tar.gz"
-      sha256 "faed372929149669056119653320e54665aaa41e98116ba6f238a018d0103ff0"
+      url "https://github.com/runedeck/cli/archive/refs/tags/v0.8.0.tar.gz"
+      sha256 "f00f3e91561169b28aa53ddfea28d773edbe3da9e3085d7759ae2f21a71979ef"
       depends_on "rust" => :build
     end
   end
